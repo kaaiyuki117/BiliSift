@@ -1,0 +1,38 @@
+name: 错误报告
+description: 过滤不准确、页面异常或连续下滑失效
+title: "[问题] "
+body:
+  - type: markdown
+    attributes:
+      value: 请先搜索现有问题。不要上传个人配置、Cookie 或含个人资料的截图。
+  - type: input
+    id: version
+    attributes:
+      label: 脚本版本、浏览器及油猴版本
+      placeholder: 例如 4.2.0 / Edge / Tampermonkey（请注明各自版本）
+    validations:
+      required: true
+  - type: dropdown
+    id: mode
+    attributes:
+      label: 过滤模式
+      options: [精准, 强关联, 弱关联, 仅黑名单, 未出现工具栏]
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: 复现步骤
+      description: 请提供可公开的示例搜索词、综合或视频页、排序、场景和连续下滑设置。
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: 预期结果和实际结果
+    validations:
+      required: true
+  - type: input
+    id: extensions
+    attributes:
+      label: 同时启用的相关扩展，以及停用后是否仍能复现

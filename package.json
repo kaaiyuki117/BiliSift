@@ -1,0 +1,14 @@
+{
+  "name": "bilisift",
+  "private": true,
+  "version": "4.2.0",
+  "scripts": {
+    "test": "node tests/check.cjs && node tests/offline.cjs",
+    "test:live": "node tests/verify.cjs",
+    "check": "node --check bilibili-search-purify-plus.user.js && node --check tests/verify.cjs && node tests/check.cjs"
+  },
+  "devDependencies": {
+    "playwright": "1.58.2",
+    "yaml": "2.8.3"
+  }
+}
