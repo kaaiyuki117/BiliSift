@@ -2,7 +2,7 @@ const { chromium } = require('playwright');
 const assert = require('node:assert/strict');
 const file = 'bilibili-search-purify-plus.user.js';
 (async()=>{
- const browser=await chromium.launch(process.env.BILISIFT_BROWSER==='chromium'?{}:{channel:'msedge'});
+ const browser=await chromium.launch({channel:process.env.BILISIFT_BROWSER || 'msedge'});
  try{
   const p=await browser.newPage({viewport:{width:1200,height:700}});
   const errors=[];p.on('pageerror',e=>errors.push(e.message));

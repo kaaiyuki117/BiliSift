@@ -19,7 +19,7 @@ jobs:
           node-version: 24
       - run: npm ci --ignore-scripts
       - run: npm run check
-      - run: npx --no-install playwright install --with-deps chromium
+      - run: google-chrome --version
       - run: node tests/offline.cjs
         env:
-          BILISIFT_BROWSER: chromium
+          BILISIFT_BROWSER: chrome
