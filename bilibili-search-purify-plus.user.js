@@ -1,5 +1,5 @@
 // ==UserScript==
-// @name         B站搜索纯净版 Plus · 连续下滑
+// @name         B站搜索纯净版 Plus
 // @namespace    local.bilibili.search.purify.plus
 // @version      4.2.0
 // @author       kaaiyuki117 (BiliSift maintainer)
